@@ -143,6 +143,25 @@ secondLargestNumber = SecondLargestNumbers()
 print('Second Largest Number is :', secondLargestNumber.secondLargestNumber(lst))
 
 ```
+# Swift
+```
+let array=[21,32,33,22,45,21,55]
+var largestNumber=0
+var secondLargestNumber=0
+for index in 0..<array.count
+{
+    if largestNumber < array[index]
+    {
+        secondLargestNumber=largestNumber
+        largestNumber=array[index]
+    }else if(secondLargestNumber<array[index])
+    {
+        secondLargestNumber=array[index]
+    }
+    
+}
+print("Second Largest Nunber is \(secondLargestNumber)")
+```
 
 3. reverse string given
 4. find third largest?
