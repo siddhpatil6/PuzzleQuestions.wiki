@@ -60,7 +60,28 @@ fun main() {
         print("Largest Number is : ${large}'")
     }
 ```
+Program Swift 👍 
+```
+class FindLargestNumber
+{
 
+    func FindLargeNumber()
+    {
+        let array = [23,23,21,56,24];
+var large=0;
+for index in 0..<array.count
+{
+  if(large<array[index])
+  {
+    large=array[index];
+  }
+}
+ print("Find Large Number: \(large)");
+}
+}
+var findLargestNumber=FindLargestNumber()
+hello.FindLargeNumber()
+```
 
 2. find second largest number in array?
 3. reverse string given
