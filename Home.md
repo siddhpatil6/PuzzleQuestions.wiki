@@ -84,7 +84,41 @@ var findLargestNumber=FindLargestNumber()
 hello.FindLargeNumber()
 ```
 
-2. find second largest number in array?
+# 2. find second largest number in array?  <br>
+## Algorithm -  <br>
+1) Initialize two variables first and second to INT_MIN as, <br>
+   first = second = INT_MIN <br>
+2) Start traversing the array, <br>
+   a) If the current element in array say arr[i] is greater <br>
+      than first. Then update first and second as, <br>
+      second = first <br>
+      first = arr[i] <br>
+   b) If the current element is in between first and second, <br>
+      then update second to store the value of current variable as <br>
+      second = arr[i] <br>
+3) Return the value stored in second. <br>
+ <br>
+
+Programs
+```
+        int[] array={23,28,26,43,27,22};
+        int largestNumber=0;
+        int secondLargestNumber=0;
+        for(int i=0;i<array.length;i++)
+        {
+            
+            if(largestNumber<array[i])
+            {
+                secondLargestNumber=largestNumber;
+                largestNumber=array[i];
+            }else if(secondLargestNumber<array[i])
+            {
+                secondLargestNumber=array[i];
+            }
+        }
+        System.out.print("Second Largest Number is: "+secondLargestNumber);
+```
+
 3. reverse string given
 4. find third largest?
 5. Example
