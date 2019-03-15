@@ -99,7 +99,10 @@ hello.FindLargeNumber()
 3) Return the value stored in second. <br>
  <br>
 
-Programs
+## Programs
+
+### Java
+
 ```
         int[] array={23,28,26,43,27,22};
         int largestNumber=0;
@@ -117,6 +120,10 @@ Programs
             }
         }
         System.out.print("Second Largest Number is: "+secondLargestNumber);
+```
+
+### Python
+```
 ```
 
 3. reverse string given
