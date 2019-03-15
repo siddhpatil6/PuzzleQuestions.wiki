@@ -28,7 +28,8 @@ public class Main
 }
 ```
 
-### Program Python :
+### Program Python 👍 
+
 ```
 class FindLargestNumber:
 
@@ -60,7 +61,7 @@ fun main() {
         print("Largest Number is : ${large}'")
     }
 ```
-Program Swift 👍 
+### Program Swift 👍 
 ```
 class FindLargestNumber
 {
