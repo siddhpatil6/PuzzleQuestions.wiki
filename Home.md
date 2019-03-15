@@ -1,5 +1,33 @@
 Welcome to the LogicalQuestion wiki!
-1. Find largest number in array?
+## 1. Find largest number in array?
+
+### Program Java:
+```
+public class Main
+{
+    public int findLargeNumber(int[] array)
+    {
+        int largestNumber=array[0]; // take first number is large
+        
+        for(int i=1;i<array.length;i++)
+        {
+            if(largestNumber<array[i])
+            {
+                largestNumber=array[i]; // if next Int variable is large than replace with largestNumber variable
+            }
+        }
+        return largestNumber;
+    }
+    
+	public static void main(String[] args) {
+
+		int[] array={2,2,4,1,5,63,12,45,77};
+		Main main=new Main();
+		System.out.println("Your largest number is: "+main.findLargeNumber(array));
+	}
+}
+```
+
 2. find second largest number in array?
 3. reverse string given
 4. find third largest?
