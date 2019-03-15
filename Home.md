@@ -143,6 +143,24 @@ secondLargestNumber = SecondLargestNumbers()
 print('Second Largest Number is :', secondLargestNumber.secondLargestNumber(lst))
 
 ```
+# Kotlin
+```
+   var array=intArrayOf(3,4,2,52,131)
+        var largestNumber=0
+        var secondLargestNumber=0
+        array.forEachIndexed { index, i ->
+            if(largestNumber<array[index])
+            {
+                secondLargestNumber = largestNumber
+                largestNumber = array[index]
+            }else if(secondLargestNumber<array[index])
+            {
+                secondLargestNumber=array[i]
+            }
+        }
+
+        print("Second Largest Number is : ${secondLargestNumber}")
+```
 # Swift
 ```
 let array=[21,32,33,22,45,21,55]
