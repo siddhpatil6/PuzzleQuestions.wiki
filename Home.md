@@ -45,6 +45,22 @@ lst = [12, 13, 24, 44, 22, 55]
 find = FindLargestNumber()
 print('Largest Number is: ', find.findLargestNumber(lst))
 ```
+Program Kotlin 👍 
+```
+fun main() {
+    	var array=intArrayOf(3,4,2,52,131)
+        var large=0
+		array.forEachIndexed{
+            index,element ->
+            if(large < array[index])
+            {
+                large=array[index]
+            }
+        }
+        print("Largest Number is : ${large}'")
+    }
+```
+
 
 2. find second largest number in array?
 3. reverse string given
