@@ -238,6 +238,30 @@ a[5]={1,2,3,4,5}
 b[100]=[]
 Print o/p b[]= {1,2,3,4,5,......,1,2,3,4,5}
 
+```
+import numpy
+
+arr = [1, 2, 3, 4, 5]
+arrs = numpy.zeros(9)
+
+
+def printValue():
+    j = 0
+    global arrs
+    for i in range(0, 9):
+        if j < len(arr):
+            arrs[i] = arr[j]
+            j = j + 1
+        else:
+            j = 0
+            arrs[i] = arr[j]
+            j=j+1
+
+    print(arrs)
+
+
+printValue()
+```
 5. difference between 
 String a="b"
 String a=new String("b")
