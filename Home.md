@@ -181,8 +181,42 @@ for index in 0..<array.count
 print("Second Largest Nunber is \(secondLargestNumber)")
 ```
 
-3. reverse string given
-4. find third largest?
+# 3. find the third largest?
+
+# Program - Python
+```
+arr = [1, 2, 3, 4, 5, 1, 5, 22, 55]
+largestNumber = 0
+secondLargestNumber = 0
+thirdLargestNumber = 0
+
+
+def findThirdLargestNumber():
+    global largestNumber
+    global secondLargestNumber
+    global thirdLargestNumber
+    for i in arr:
+        if largestNumber < i:
+            thirdLargestNumber = secondLargestNumber
+            secondLargestNumber = largestNumber
+            largestNumber = i
+        elif secondLargestNumber < i:
+            thirdLargestNumber = secondLargestNumber
+            secondLargestNumber = i
+        elif thirdLargestNumber < i:
+            thirdLargestNumber = i
+
+    print('Largest Number: ', largestNumber)
+    print('Second Largest Number: ', secondLargestNumber)
+    print('Third Largest Number', thirdLargestNumber)
+
+
+findThirdLargestNumber()
+```
+4. reverse string given
+```
+
+```
 5. Example
 a[5]={1,2,3,4,5}
 b[100]=[]
