@@ -215,7 +215,24 @@ findThirdLargestNumber()
 ```
 4. reverse string given
 ```
+string = list("Hello world")
 
+
+def reverseString():
+    global string
+    length = len(string)-1
+
+    for i in range(0, len(string)):
+            if i < (len(string) / 2):
+                temp = string[i]
+                string[i] = string[length]
+                string[length] = temp
+                length = length-1
+
+    print(string)
+
+
+reverseString()
 ```
 5. Example
 a[5]={1,2,3,4,5}
