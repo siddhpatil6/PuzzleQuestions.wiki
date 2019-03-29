@@ -220,14 +220,13 @@ string = list("Hello world")
 
 def reverseString():
     global string
-    length = len(string)-1
-
-    for i in range(0, len(string)):
-            if i < (len(string) / 2):
-                temp = string[i]
-                string[i] = string[length]
-                string[length] = temp
-                length = length-1
+    length = len(string) - 1
+    midLength = int(len(string) / 2)
+    for i in range(0, midLength):
+        temp = string[i]
+        string[i] = string[length]
+        string[length] = temp
+        length = length - 1
 
     print(string)
 
