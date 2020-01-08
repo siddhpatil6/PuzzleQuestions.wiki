@@ -271,4 +271,4 @@ String a=new String("b")
 a[]={1,2,3,5,7} ex 1+7=8
 7. How to reverse String?
 8. How to remove duplicate value from string?
-9. there are one drum and two buckets and one bucket of 3 ltr and another is of 4 ltr and you have to fill drum of ltr in minimum attempt?
+9. there are one drum and two buckets and one bucket of 3 ltr and another is of 4 ltr and you have to fill drum of 5 ltr in minimum attempt?
